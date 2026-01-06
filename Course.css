@@ -1,0 +1,154 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+  body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: lightgray;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: #fff;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f1c40f;
+}
+
+.navbar nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+}
+
+.navbar nav a:hover {
+  color: #f1c40f;
+}
+
+.contact-info {
+  font-size: 0.9rem;
+}
+
+Courses Section
+.courses {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.courses h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #2c3e50;
+}
+
+/* Grid Layout */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .courses {
+    padding: 40px 20px;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
+ #h2{
+  margin-bottom: 50px;
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+}
+.courses {
+  padding: 200px 10px;
+  text-align: center;
+}
+.course-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+}
+.course {
+  width: 400px;
+  /* background: #f2e4c5; */
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding-bottom: 100px;
+  border: 1px solid #8b2d2d;
+}
+.course img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+  object-fit:cover;
+}
+.course h3 {
+  margin: 10px 0;
+}
+
+ .btn-courses{
+    /* Size & Space */
+    width: 150px;
+    height: 45px;
+    padding: 10px 20px;
+    margin: 10px;
+
+    /* Color */
+    background-color: gray;
+    color: white;
+
+    /* Border */
+    border: 2px solid #92b300;
+    border-radius: 10px;
+
+    /* Text */
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+
+    /* Effect */
+    cursor: pointer;
+    box-shadow: 3px 3px 6px gray;
+    outline: none;
+
+    /* Animation */
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.btn-courses:hover{
+    background-color: #b3000f;
+    color: yellow;
+    transform: scale(1.05);
+}
+
+/* Click effect */
+.btn-courses:active{
+    background-color: red;
+    box-shadow: 1px 1px 3px gray;
+}

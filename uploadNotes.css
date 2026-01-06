@@ -1,0 +1,173 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: yellowgreen;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: #fff;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f1c40f;
+}
+
+.navbar nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+}
+
+.navbar nav a:hover {
+  color: #f1c40f;
+}
+
+/* Upload Section */
+.notes-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.upload-box {
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.upload-box input,
+.upload-box select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.upload-box button {
+  padding: 10px 20px;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.upload-box button:hover {
+  background: #f1c40f;
+  color: #2c3e50;
+}
+
+/* Notes Display Section */
+.notes-display {
+  padding: 20px 40px;
+}
+
+.notes-display h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Course Sections */
+#course-div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  /* width: 600px;             div ki width */
+  height: 650px; /* div ki height */
+  /* background-color: #f0f0f08a;  background color  */
+  /* border: 2px solid #333;    border */
+  border-radius: 10px; /* corners ko gol karna */
+  padding: 20px; /* andar ka space */
+  margin: 20px auto; /* bahar ka space, center align */
+  text-align: center; /* text ko center karna */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.893); /* shadow effect */
+}
+
+#course-div:hover {
+  /* background-color: #d1ffd3; */
+  transform: scale(1.05); /* thoda zoom effect */
+  transition: 0.3s ease; /*  smooth animation */
+}
+.course-notes {
+  background: #fff; /* White background */
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 90, 80);
+  width: 80%;
+  /* border: #50412c; */
+}
+
+.course-notes h1 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Sub-Categories */
+.sub-category {
+  margin-bottom: 20px;
+}
+
+.sub-category h4 {
+  margin-bottom: 10px;
+  color: #34495e;
+}
+
+.sub-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sub-category li {
+  background: #eaeaea;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  /* display: flex;
+  flex-direction: row; */
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sub-category button {
+  padding: 5px 10px;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.sub-category button:hover {
+  background: #f1c40f;
+  color: #2c3e50;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .upload-box {
+    width: 90%;
+  }
+
+  .notes-display {
+    padding: 20px;
+  }
+}
